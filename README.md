@@ -25,9 +25,8 @@ The operation in each state of the life cycle is as follows
   end state
 
 # Supported models
-Hokuyo's SCIP 2.2-compliant LiDAR
-Tested models: `UTM-30LX-EW`, `UST-10LX`, `UTM-30LX`, `URG-04LX-UG01`, `UAM-05LP`, `UAM-05LPA`
-
+Hokuyo's SCIP 2.2-compliant LiDAR  
+Tested models: `UTM-30LX-EW`, `UST-10LX`, `UST-15LX`, `UST-20LX`, `UST-30LX`, `UST-30LC`, `UTM-30LX`, `URG-04LX-UG01`, `UAM-05LP`, `UAM-05LPA`  
 Tested Environments: `foxy`, `galactic`, `humble`
 
 # License
