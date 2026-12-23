@@ -105,7 +105,7 @@ The urg_libray C API is licensed under the `Simplified BSD License`.
 
 ```
 $ cd ros2_ws/src
-$ git clone --recurse https://github.com/iHaruruki/urg_node2.git
+$ git clone --recurse https://github.com/syblab/urg_node2.git
 ```
 
 2. Installing Related Packages
